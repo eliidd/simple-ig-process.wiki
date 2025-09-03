@@ -13,4 +13,6 @@ Lorem ipsum
 |col1 h|col2 h|
 ---|---
 |txt in cel1|txt in cel2|
+|txt in cel3|txt in cel4|
+|txt in cel5|txt in cel6|
 
