@@ -10,4 +10,7 @@ Welcome to the simple-ig-process wiki!
 
 Lorem ipsum
 ***
+|col1 h|col2 h|
+---|---
+|txt in cel1|txt in cel2|
 
