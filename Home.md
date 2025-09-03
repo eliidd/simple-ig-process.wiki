@@ -1,5 +1,9 @@
 Welcome to the simple-ig-process wiki!
 
+# Table of Contents
+1. [My Topic Title](#Lorem-ipsum)
+2. [My topic subtitle](#Dolor-sit-amet)
+
 # Lorem ipsum
 
 ## Dolor sit amet
